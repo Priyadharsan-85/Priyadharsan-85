@@ -1,31 +1,44 @@
-name: Generate Snake Animation
+name: Profile animations
 
 on:
   schedule:
-    - cron: "0 */12 * * *"   # runs every 12 hours
-  workflow_dispatch:           # lets you trigger it manually too
+    - cron: "0 18 * * *"
+  workflow_dispatch:
   push:
-    branches:
-      - main
+    branches: [main]
+    paths: [".github/workflows/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-animations
 
 jobs:
-  generate:
+  build:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
-
+    timeout-minutes: 20
     steps:
-      - name: Generate Snake SVG
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+      - uses: actions/checkout@v5
 
-      - name: Push output to output branch
-        uses: crazy-max/ghaction-github-pages@v3
-        with:
-          target_branch: output
-          build_dir: dist
+      - name: 3D contribution graph
+        uses: yoshi389111/github-profile-3d-contrib@latest
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Pac-Man graph
+        uses: abozanona/pacman-contribution-graph@v5.3.2
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: pacman
+
+      - name: Save the images to the repo
+        run: |
+          cp dist/pacman-contribution-graph*.svg assets/
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add profile-3d-contrib assets
+          git commit -m "Update profile animations" || exit 0
+          git pull --rebase
+          git push
