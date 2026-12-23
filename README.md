@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<img width="100%" alt="G. Priyadharsan" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e1a,100:4a90d9&height=220&section=header&text=G.%20Priyadharsan&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20Chennai%2C%20India&descSize=18&descAlignY=57"/>
+<img width="100%" alt="G. Priyadharsan, Full Stack Developer, Chennai, India" src="./assets/hero.svg"/>
 
 <img alt="Typing introduction" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=4A90D9&center=true&vCenter=true&width=720&lines=Full+Stack+Developer;Computer+Science+and+Engineering+Undergraduate;750%2B+LeetCode+problems+solved;Building+with+TypeScript%2C+Java+and+Python;Ship+fast.+Iterate.+Keep+it+simple."/>
 
@@ -22,11 +22,9 @@
 
 </div>
 
-<img width="100%" alt="" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
+<img width="100%" alt="" src="./assets/divider.svg"/>
 
 ## About Me
-
-<img align="right" width="320" alt="Developer at work" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
 
 I build web apps that are fast, clean, and don't break at 3am.
 
@@ -35,21 +33,15 @@ I build web apps that are fast, clean, and don't break at 3am.
 - Currently deep in **Next.js** and **TypeScript**, and trying not to over-engineer things
 - Competitive programmer with 750+ LeetCode problems solved
 
-```yaml
-name:      G. Priyadharsan
-role:      Full Stack Developer
-location:  Chennai, India
-stack:     [TypeScript, React, Next.js, Node.js, Spring Boot, Python]
-approach:  ship fast, iterate, keep it simple
-```
+<img width="100%" alt="Terminal: G. Priyadharsan, Full Stack Developer. Focus: Next.js, TypeScript, AI agents. 750+ LeetCode problems solved." src="./assets/terminal.svg"/>
 
-<br clear="right"/>
-
-<img width="100%" alt="" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
+<img width="100%" alt="" src="./assets/divider.svg"/>
 
 ## Tech Stack
 
 <div align="center">
+
+<img width="100%" alt="TypeScript, Next.js, Node.js, Java, Spring Boot, Python, PostgreSQL, Docker, React, Redis, Yjs, Solidity and Expo in orbit" src="./assets/orbit.svg"/>
 
 **Languages**
 
@@ -85,7 +77,7 @@ approach:  ship fast, iterate, keep it simple
 
 </div>
 
-<img width="100%" alt="" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
+<img width="100%" alt="" src="./assets/divider.svg"/>
 
 ## Featured Projects
 
@@ -198,7 +190,7 @@ Counterfeit medicine detection and supply chain tracking using RFID hardware wit
 </tr>
 </table>
 
-<img width="100%" alt="" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
+<img width="100%" alt="" src="./assets/divider.svg"/>
 
 ## Experience
 
@@ -216,17 +208,13 @@ Counterfeit medicine detection and supply chain tracking using RFID hardware wit
 
 ## Achievements
 
-<img align="right" width="260" alt="Coding at a dual monitor setup" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
-
 ![LeetCode](https://img.shields.io/badge/LeetCode-750%2B_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
 ![Knight](https://img.shields.io/badge/LeetCode-Knight_Badge-4a90d9?style=for-the-badge&logo=leetcode&logoColor=white)
 
 - Finalist, Data Science and Machine Learning Hackathon, IIT Bhubaneswar
 - Finalist, Hack Chrono, Chandigarh University, Punjab
 
-<br clear="right"/>
-
-<img width="100%" alt="" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
+<img width="100%" alt="" src="./assets/divider.svg"/>
 
 ## GitHub Analytics
 
@@ -241,6 +229,10 @@ Counterfeit medicine detection and supply chain tracking using RFID hardware wit
 
 </div>
 
+## Contributions in 3D
+
+<img width="100%" alt="3D contribution graph" src="./profile-3d-contrib/profile-night-view.svg"/>
+
 ## Watch my contributions get eaten
 
 <picture>
@@ -249,13 +241,11 @@ Counterfeit medicine detection and supply chain tracking using RFID hardware wit
   <img alt="Snake animation eating the contribution graph" src="https://raw.githubusercontent.com/Priyadharsan-85/Priyadharsan-85/output/github-snake-dark.svg" width="100%"/>
 </picture>
 
-<img width="100%" alt="" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
+<img width="100%" alt="" src="./assets/divider.svg"/>
 
 ## Let's Connect
 
 <div align="center">
-
-<img width="200" alt="Coding from home" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"/>
 
 Open to collaborating on interesting projects. Send a message and let's build something.
 
